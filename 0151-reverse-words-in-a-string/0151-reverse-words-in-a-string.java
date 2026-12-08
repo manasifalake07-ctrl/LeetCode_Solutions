@@ -1,13 +1,11 @@
 class Solution {
     public String reverseWords(String s) {
-        String[] parts = s.trim().split("\\s+");
+        String [] words = s.trim().split("\\s+");
+        String out = "";
         StringBuilder sb = new StringBuilder();
-        for(int i = parts.length - 1; i >= 0; i--) {
-            sb.append(parts[i]);
-            if(i > 0) {
-                sb.append(' ');
-            }
+        for(int i = words.length - 1 ; i > 0 ; i--) {
+            out += words[i] + " ";
         }
-        return(sb.toString());
+        return(out + words[0]);
     }
 }
