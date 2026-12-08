@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0912-sort-an-array) |
 | [1572-matrix-diagonal-sum](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/1572-matrix-diagonal-sum) |
+| [2404-most-frequent-even-element](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/2404-most-frequent-even-element) |
 | [3033-modify-the-matrix](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/3033-modify-the-matrix) |
 ## Math
 |  |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0389-find-the-difference) |
+| [2404-most-frequent-even-element](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/2404-most-frequent-even-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [2404-most-frequent-even-element](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/2404-most-frequent-even-element) |
 ## Trie
 |  |
 | ------- |
