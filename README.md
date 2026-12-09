@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0905-sort-array-by-parity](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0179-largest-number](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0242-valid-anagram) |
+| [0345-reverse-vowels-of-a-string](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0392-is-subsequence) |
