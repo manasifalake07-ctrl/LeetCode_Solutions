@@ -1,19 +1,14 @@
 class Solution {
     public char findTheDifference(String s, String t) {
-        int a = 0;
-        int b = 0;
-        char c;
+        int sum = 0;
+        int total = 0;
         for(int i = 0 ; i < s.length() ; i++) {
-            a += s.charAt(i);
+            sum += (int) s.charAt(i);
         }
         for(int i = 0 ; i < t.length() ; i++) {
-            b += t.charAt(i);
+            total += (int) t.charAt(i);
         }
-        if(a > b) {
-            c = (char) (a - b);
-        } else {
-            c = (char) (b - a);
-        }
+        char c = (char) (total - sum);
         return(c);
     }
 }
