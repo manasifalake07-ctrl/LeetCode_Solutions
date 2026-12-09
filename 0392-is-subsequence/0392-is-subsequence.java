@@ -8,9 +8,6 @@ class Solution {
             }
             j++;
         }
-        if(s.length() == i) {
-            return(true);
-        }
-        return(false);
+        return(i == s.length());
     }
 }
