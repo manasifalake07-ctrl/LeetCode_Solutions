@@ -1,6 +1,6 @@
 class Solution {
     //T(n*L)S(L)
-    public String makeString(String s) {
+    private String makeString(String s) {
         StringBuilder sb = new StringBuilder();
         int count = 1;
         for(int i = 1 ; i < s.length() ; i++) {
