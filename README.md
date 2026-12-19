@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0912-sort-an-array) |
 | [1572-matrix-diagonal-sum](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/1572-matrix-diagonal-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2404-most-frequent-even-element](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/2404-most-frequent-even-element) |
 | [3033-modify-the-matrix](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/3033-modify-the-matrix) |
 ## Math
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0905-sort-array-by-parity](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
 | [1768-merge-strings-alternately](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/0680-valid-palindrome-ii) |
 | [1108-defanging-an-ip-address](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/manasifalake07-ctrl/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Queue
 |  |
 | ------- |
