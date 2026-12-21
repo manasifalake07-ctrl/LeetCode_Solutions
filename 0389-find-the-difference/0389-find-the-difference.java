@@ -1,14 +1,12 @@
 class Solution {
     public char findTheDifference(String s, String t) {
-        int sum = 0;
-        int total = 0;
-        for(int i = 0 ; i < s.length() ; i++) {
-            sum += (int) s.charAt(i);
+        int xor = 0;
+        for(char c : s.toCharArray()) {
+            xor ^= c;
         }
-        for(int i = 0 ; i < t.length() ; i++) {
-            total += (int) t.charAt(i);
+        for(char c : t.toCharArray()) {
+            xor ^= c;
         }
-        char c = (char) (total - sum);
-        return(c);
+        return((char) xor);
     }
 }
